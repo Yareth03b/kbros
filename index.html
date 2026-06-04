@@ -1,0 +1,110 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background-color: #e8f4ff;
+            /* El color que pediste */
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-box {
+            background: transparent;
+            /* Si quieres que no tenga fondo, o usa "white" */
+            padding: 40px;
+            width: 350px;
+            margin-left: 20px;
+        }
+
+        h1 {
+            color: #c0bfbf;
+            /* Un gris medio, como el original */
+            font-size: 32px;
+            /* Tamaño grande */
+            font-weight: 500;
+            /* Peso medio, no tan negrita */
+            margin-bottom: 50px;
+            letter-spacing: 1px;
+            /* Un poco de espacio entre letras */
+        }
+
+        label {
+            display: block;
+            /* Hace que el texto quede arriba del input */
+            color: #4a6785;
+            /* Un azul grisáceo profesional */
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            /* Espacio entre el texto y la línea */
+        }
+
+        input {
+            width: 320px;
+            padding: 10px 5px;
+            /* Ajustado: menos padding arriba/abajo, un poco a los lados */
+            margin-bottom: 25px;
+            /* Espacio entre elementos */
+            background-color: #eef6ff;
+            /* El color de fondo que tenías */
+
+            /* Configuración de la línea inferior */
+            border: none;
+            /* Quitamos todos los bordes */
+            border-bottom: 1.5px solid #000000;
+            /* Línea negra sólida */
+
+            /* Texto */
+            color: #000000;
+            font-weight: bold;
+            font-size: 13px;
+
+            /* Extra para que se vea bien al hacer clic */
+            outline: none;
+        }
+
+        button {
+            width: 320px;
+            padding: 12px;
+            background-color: #007bff;
+            color: rgb(255, 255, 255);
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            /* Espacio extra arriba del botón */
+            font-size: 16px;
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+        <h1>INTRANET</h1>
+        <input type="text" id="user" placeholder="USUARIO">
+        <input type="password" id="pass" placeholder="CONTRASEÑA">
+        <button onclick="irAPagina()">INGRESAR</button>
+    </div>
+
+    <script>
+    function irAPagina() {
+        // Cambiamos "bienvenido.html" por "contenido.html"
+        window.location.href = "contenido.html";
+    }
+</script>
+
+</body>
+
+</html>
